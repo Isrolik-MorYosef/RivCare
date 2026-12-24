@@ -28,4 +28,6 @@ const routes: RouteObject[] = [
 ]
 
 export const router =
-  import.meta.env.MODE === 'embed' ? createMemoryRouter(routes) : createBrowserRouter(routes)
+  import.meta.env.MODE === 'embed'
+    ? createMemoryRouter(routes)
+    : createBrowserRouter(routes, { basename: import.meta.env.BASE_URL })

@@ -1,4 +1,5 @@
 import { CalendarDays, FolderOpen, HeartPulse, House, Pill, Route, Settings, type LucideIcon } from 'lucide-react'
+import { PATHS } from './paths'
 
 export interface NavItem {
   to: string
@@ -8,15 +9,7 @@ export interface NavItem {
   icon: LucideIcon
 }
 
-export const PATHS = {
-  dashboard: '/',
-  protocol: '/protocol',
-  medications: '/medications',
-  calendar: '/calendar',
-  records: '/records',
-  tracking: '/tracking',
-  settings: '/settings',
-} as const
+export { PATHS }
 
 export const NAV_ITEMS: NavItem[] = [
   { to: PATHS.dashboard, label: 'סקירה כללית', shortLabel: 'סקירה', icon: House },

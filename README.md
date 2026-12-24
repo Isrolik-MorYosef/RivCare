@@ -19,6 +19,18 @@ npm run lint
 
 `npm run build:embed` writes `dist-embed/`, a copy that runs from any folder or frame without a server route setup.
 
+## Deploy
+
+Every push to `main` runs `.github/workflows/deploy.yml`, which lints, tests, builds and publishes to GitHub Pages. In the repository settings, Pages must use **GitHub Actions** as its source.
+
+The site is served from `/<repository name>/`. The workflow passes that path to the build as `BASE_PATH`, so renaming the repository needs no code change. To try it locally:
+
+```sh
+BASE_PATH=/medical-care-management/ npm run build
+```
+
+The build also writes one HTML file per page, such as `calendar.html`, and a `404.html`. GitHub Pages has no server-side routing, so these files are what make refreshing or sharing an inner page work.
+
 ## Structure
 
 ```
