@@ -26,7 +26,7 @@ Every push to `main` runs `.github/workflows/deploy.yml`, which lints, tests, bu
 The site is served from `/<repository name>/`. The workflow passes that path to the build as `BASE_PATH`, so renaming the repository needs no code change. To try it locally:
 
 ```sh
-BASE_PATH=/medical-care-management/ npm run build
+BASE_PATH=/RivCare/ npm run build
 ```
 
 The build also writes one HTML file per page, such as `calendar.html`, and a `404.html`. GitHub Pages has no server-side routing, so these files are what make refreshing or sharing an inner page work.
